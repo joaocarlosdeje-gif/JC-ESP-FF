@@ -1,0 +1,14 @@
+COMO GERAR O APK PELO GITHUB (SEM PC)
+
+1. Extraia este ZIP no celular.
+2. No navegador, entre em https://github.com e crie uma conta, se ainda não tiver.
+3. Crie um repositório novo chamado JC-ESP-FF.
+4. Envie todos os arquivos e pastas desta pasta para o repositório, mantendo a estrutura.
+5. Abra a aba Actions do repositório.
+6. Se aparecer a opção, confirme que deseja habilitar GitHub Actions.
+7. Abra o workflow "Build JC ESP FF APK" e toque em Run workflow.
+8. Aguarde ficar verde. Abra a execução concluída e baixe o artefato "JC-ESP-FF-debug-apk".
+9. Extraia o artefato e instale app-debug.apk no Android.
+
+O APK é uma versão de demonstração. Box, Linha, Nome e Distância usam dados fictícios
+na própria tela; o app não lê posições reais nem interage com o Free Fire.
